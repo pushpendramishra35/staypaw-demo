@@ -1,10 +1,10 @@
 {
-  "builtAt": "2026-12-30T18:40:43.998Z",
+  "builtAt": "2026-12-31T08:02:45.463Z",
   "basePath": "/staypaw-demo",
-  "sourceFingerprint": "3dd21c95d2af584159c347b10f4d2fbf95c883e02dbc6e124091af8e5f6257a7",
+  "sourceFingerprint": "5d733c8239a27d12e80fdb4bfbd4103ea9c3156b9d6778025ef3e0f89c343af0",
   "framework": "Expo Web",
   "mode": "synthetic visitor-local workspace",
-  "privateSource": "https://github.com/pushpendramishra35/staypaw",
   "realCharges": false,
-  "physicalPush": false
+  "physicalPush": false,
+  "messagesSent": false
 }
